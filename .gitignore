@@ -1,0 +1,45 @@
+# Data
+data/
+*.tar
+*.tar.gz
+*.zip
+
+# Results and checkpoints
+checkpoints/
+*.pth
+*.pt
+results/logs/*.csv
+results/logs/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+_extract_report.py
+_report_extracted.txt
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cluster/HPC
+slurm-*.out
+*.err
